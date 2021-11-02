@@ -9,5 +9,5 @@ Installation:
 2. Extract the .zip file into a folder.
 3. 
 
-# Linux
-# MacOS
+# GNU/Linux
+# macOS and Mac OSX
